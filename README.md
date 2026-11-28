@@ -2,7 +2,7 @@
 
 ## Overview
 
-The Smart Project & Task Management System is an Information Systems Analysis & Design project developed for a mid-sized software company.
+The Smart Project & Task Management System is an Information Systems Analysis & Design and Software Engineering I project developed for a mid-sized software company.
 
 The system aims to centralize project tracking, task management, resource allocation, reporting, and workflow monitoring through a unified platform.
 
@@ -101,6 +101,11 @@ The system aims to centralize project tracking, task management, resource alloca
 - ERD Diagram
 - PERT Analysis
 - Gantt Chart
+- Jira Board
+- Jira Backlog
+- Use Case Diagram
+- Class Diagram
+- Activity Diagram
 
 ---
 
@@ -115,7 +120,8 @@ The system aims to centralize project tracking, task management, resource alloca
 
 ## Authors
 
-Group C1
+Group C1 in IS
+Group A4 and Same Team
 
 - Philopateer Wahed
 - Yousef Mohamed
