@@ -73,6 +73,21 @@ The system aims to centralize project tracking, task management, resource alloca
 
 ![images/microsoft_access.png](https://github.com/Kerolosnady1/smart-project-task-management-system-is-analysis/blob/master/images/microsoft_access.png?raw=true)
 
+### Jira Backlog
+![images/jira_backlog.png](https://github.com/Kerolosnady1/smart-project-task-management-system-is-analysis/blob/master/images/jira_backlog.png?raw=true)
+
+### Jira Board
+![images/jira_board.png](https://github.com/Kerolosnady1/smart-project-task-management-system-is-analysis/blob/master/images/jira_board.png?raw=true)
+
+### Use Case Diagram
+![images/use_case_diagram.png](https://github.com/Kerolosnady1/smart-project-task-management-system-is-analysis/blob/master/images/use_case_diagram.png?raw=true)
+
+### Class Diagram
+![images/class_diagram.png](https://github.com/Kerolosnady1/smart-project-task-management-system-is-analysis/blob/master/images/class_diagram.png?raw=true)
+
+### Activity Diagram
+![images/activity_digram.png](https://github.com/Kerolosnady1/smart-project-task-management-system-is-analysis/blob/master/images/activity_diagram.png?raw=true)
+
 ---
 
 ## Project Artifacts
